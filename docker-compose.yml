@@ -1,0 +1,30 @@
+services:
+  brickfit:
+    build: .
+    image: brickfit:latest
+    container_name: brickfit
+    restart: unless-stopped
+    ports:
+      # Bind to localhost by default so only your HTTPS reverse proxy reaches BrickFit
+      - "${BRICKFIT_BIND_HOST:-127.0.0.1}:${BRICKFIT_PORT:-8000}:8000"
+    environment:
+      BRICKFIT_DATA_DIR: /data
+      BRICKFIT_SECRET_KEY: ${BRICKFIT_SECRET_KEY:?Set BRICKFIT_SECRET_KEY in .env (openssl rand -hex 32)}
+      BRICKFIT_SETUP_TOKEN: ${BRICKFIT_SETUP_TOKEN:-}
+      BRICKFIT_PUBLIC_ORIGIN: ${BRICKFIT_PUBLIC_ORIGIN:-}
+      BRICKFIT_ALLOWED_ORIGINS: ${BRICKFIT_ALLOWED_ORIGINS:-}
+      BRICKFIT_TRUST_PROXY: ${BRICKFIT_TRUST_PROXY:-true}
+      BRICKFIT_COOKIE_SECURE: ${BRICKFIT_COOKIE_SECURE:-auto}
+      BRICKFIT_AUTO_DOWNLOAD_LDRAW: ${BRICKFIT_AUTO_DOWNLOAD_LDRAW:-true}
+      BRICKFIT_SESSION_IDLE_HOURS: ${BRICKFIT_SESSION_IDLE_HOURS:-12}
+      BRICKFIT_SESSION_MAX_DAYS: ${BRICKFIT_SESSION_MAX_DAYS:-7}
+      BRICKFIT_ENABLE_DOCS: ${BRICKFIT_ENABLE_DOCS:-false}
+    volumes:
+      - brickfit_data:/data
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+
+volumes:
+  brickfit_data:

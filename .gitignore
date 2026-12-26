@@ -1,0 +1,31 @@
+# Python
+backend/.venv/
+**/__pycache__/
+*.py[cod]
+**/.pytest_cache/
+*.egg-info/
+
+# Frontend / Node
+frontend/node_modules/
+frontend/dist/
+**/tsconfig.tsbuildinfo
+*.tsbuildinfo
+
+# BrickFit runtime data & secrets (keep backend/data/*.json static catalogs)
+backend/data/ldraw/
+backend/data/ldraw_tmp/
+backend/data/complete.zip*
+backend/data/parts_index.sqlite*
+backend/data/auth.sqlite*
+backend/data/.secret_key
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+
+# Environment & local files
+.env
+.env.local
+.env.*.local
+*.log
+.DS_Store
+Thumbs.db

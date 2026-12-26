@@ -1,0 +1,15 @@
+**/.venv
+**/node_modules
+**/__pycache__
+**/.pytest_cache
+frontend/dist
+backend/data/ldraw
+backend/data/parts_index.sqlite*
+backend/data/auth.sqlite*
+backend/data/.secret_key
+backend/data/complete.zip*
+backend/data/ldraw_tmp
+backend/tests
+.env
+.git
+*.log

@@ -1,0 +1,1855 @@
+[
+  {
+    "id": "bambu-x2d",
+    "brand": "Bambu Lab",
+    "model": "X2D",
+    "slicer": "bambu",
+    "area": [
+      20.5,
+      0,
+      256,
+      256
+    ],
+    "exclude": []
+  },
+  {
+    "id": "bambu-h2d",
+    "brand": "Bambu Lab",
+    "model": "H2D",
+    "slicer": "bambu",
+    "area": [
+      25,
+      0,
+      325,
+      320
+    ],
+    "exclude": []
+  },
+  {
+    "id": "bambu-h2d-pro",
+    "brand": "Bambu Lab",
+    "model": "H2D Pro",
+    "slicer": "bambu",
+    "area": [
+      25,
+      0,
+      325,
+      320
+    ],
+    "exclude": []
+  },
+  {
+    "id": "bambu-h2c",
+    "brand": "Bambu Lab",
+    "model": "H2C",
+    "slicer": "bambu",
+    "area": [
+      25,
+      0,
+      325,
+      320
+    ],
+    "exclude": []
+  },
+  {
+    "id": "bambu-h2s",
+    "brand": "Bambu Lab",
+    "model": "H2S",
+    "slicer": "bambu",
+    "area": [
+      0,
+      0,
+      340,
+      320
+    ],
+    "exclude": []
+  },
+  {
+    "id": "bambu-h3c",
+    "brand": "Bambu Lab",
+    "model": "H3C",
+    "slicer": "bambu",
+    "area": [
+      0,
+      0,
+      330,
+      320
+    ],
+    "exclude": []
+  },
+  {
+    "id": "bambu-x1c",
+    "brand": "Bambu Lab",
+    "model": "X1 Carbon",
+    "slicer": "bambu",
+    "area": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "exclude": [
+      [
+        0,
+        0,
+        18,
+        28
+      ],
+      [
+        238.5,
+        0.5,
+        240.5,
+        12.5
+      ],
+      [
+        34.5,
+        1,
+        185.5,
+        12.5
+      ],
+      [
+        209.5,
+        1,
+        220.5,
+        8.5
+      ],
+      [
+        225.5,
+        1,
+        231.5,
+        12.5
+      ]
+    ]
+  },
+  {
+    "id": "bambu-x1",
+    "brand": "Bambu Lab",
+    "model": "X1",
+    "slicer": "bambu",
+    "area": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "exclude": [
+      [
+        0,
+        0,
+        18,
+        28
+      ],
+      [
+        238.5,
+        0.5,
+        240.5,
+        12.5
+      ],
+      [
+        34.5,
+        1,
+        185.5,
+        12.5
+      ],
+      [
+        209.5,
+        1,
+        220.5,
+        8.5
+      ],
+      [
+        225.5,
+        1,
+        231.5,
+        12.5
+      ]
+    ]
+  },
+  {
+    "id": "bambu-x1e",
+    "brand": "Bambu Lab",
+    "model": "X1E",
+    "slicer": "bambu",
+    "area": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "exclude": [
+      [
+        0,
+        0,
+        18,
+        28
+      ],
+      [
+        238.5,
+        0.5,
+        240.5,
+        12.5
+      ],
+      [
+        34.5,
+        1,
+        185.5,
+        12.5
+      ],
+      [
+        209.5,
+        1,
+        220.5,
+        8.5
+      ],
+      [
+        225.5,
+        1,
+        231.5,
+        12.5
+      ]
+    ]
+  },
+  {
+    "id": "bambu-p2s",
+    "brand": "Bambu Lab",
+    "model": "P2S",
+    "slicer": "bambu",
+    "area": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "exclude": []
+  },
+  {
+    "id": "bambu-p1s",
+    "brand": "Bambu Lab",
+    "model": "P1S",
+    "slicer": "bambu",
+    "area": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "exclude": [
+      [
+        0,
+        0,
+        18,
+        28
+      ],
+      [
+        239,
+        0.5,
+        240.5,
+        11.5
+      ]
+    ]
+  },
+  {
+    "id": "bambu-p1p",
+    "brand": "Bambu Lab",
+    "model": "P1P",
+    "slicer": "bambu",
+    "area": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "exclude": [
+      [
+        0,
+        0,
+        18,
+        28
+      ],
+      [
+        239,
+        0.5,
+        240.5,
+        11.5
+      ]
+    ]
+  },
+  {
+    "id": "bambu-a2l",
+    "brand": "Bambu Lab",
+    "model": "A2L",
+    "slicer": "bambu",
+    "area": [
+      0,
+      0,
+      330,
+      320
+    ],
+    "exclude": []
+  },
+  {
+    "id": "bambu-a1",
+    "brand": "Bambu Lab",
+    "model": "A1",
+    "slicer": "bambu",
+    "area": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "exclude": []
+  },
+  {
+    "id": "bambu-a1-mini",
+    "brand": "Bambu Lab",
+    "model": "A1 mini",
+    "slicer": "bambu",
+    "area": [
+      0,
+      0,
+      180,
+      180
+    ],
+    "exclude": []
+  },
+  {
+    "id": "bambu-p3c",
+    "brand": "Bambu Lab",
+    "model": "P3C",
+    "slicer": "bambu",
+    "area": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "exclude": []
+  },
+  {
+    "id": "prusa-core-one",
+    "brand": "Prusa",
+    "model": "CORE One",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      250,
+      220
+    ],
+    "exclude": []
+  },
+  {
+    "id": "prusa-core-one-l",
+    "brand": "Prusa",
+    "model": "CORE One L",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      300,
+      300
+    ],
+    "exclude": []
+  },
+  {
+    "id": "prusa-mk4s",
+    "brand": "Prusa",
+    "model": "MK4S",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      250,
+      210
+    ],
+    "exclude": []
+  },
+  {
+    "id": "prusa-mk4",
+    "brand": "Prusa",
+    "model": "MK4",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      250,
+      210
+    ],
+    "exclude": []
+  },
+  {
+    "id": "prusa-mini",
+    "brand": "Prusa",
+    "model": "MINI",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      180,
+      180
+    ],
+    "exclude": []
+  },
+  {
+    "id": "prusa-xl",
+    "brand": "Prusa",
+    "model": "XL",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      360,
+      360
+    ],
+    "exclude": []
+  },
+  {
+    "id": "prusa-xl-5t",
+    "brand": "Prusa",
+    "model": "XL 5-tool",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      360,
+      360
+    ],
+    "exclude": []
+  },
+  {
+    "id": "prusa-mk3.5",
+    "brand": "Prusa",
+    "model": "MK3.5",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      250,
+      210
+    ],
+    "exclude": []
+  },
+  {
+    "id": "creality-k2-plus",
+    "brand": "Creality",
+    "model": "K2 Plus",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      350,
+      350
+    ],
+    "exclude": []
+  },
+  {
+    "id": "creality-k2-pro",
+    "brand": "Creality",
+    "model": "K2 Pro",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      300,
+      300
+    ],
+    "exclude": []
+  },
+  {
+    "id": "creality-k2",
+    "brand": "Creality",
+    "model": "K2",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      260,
+      260
+    ],
+    "exclude": []
+  },
+  {
+    "id": "creality-k2-se",
+    "brand": "Creality",
+    "model": "K2 SE",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      220,
+      215
+    ],
+    "exclude": []
+  },
+  {
+    "id": "creality-sparkx-i7",
+    "brand": "Creality",
+    "model": "SPARKX i7",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      260,
+      260
+    ],
+    "exclude": []
+  },
+  {
+    "id": "creality-k1c",
+    "brand": "Creality",
+    "model": "K1C",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      220,
+      220
+    ],
+    "exclude": []
+  },
+  {
+    "id": "creality-k1",
+    "brand": "Creality",
+    "model": "K1",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      220,
+      220
+    ],
+    "exclude": []
+  },
+  {
+    "id": "creality-k1-max",
+    "brand": "Creality",
+    "model": "K1 Max",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      300,
+      300
+    ],
+    "exclude": []
+  },
+  {
+    "id": "creality-k1-se",
+    "brand": "Creality",
+    "model": "K1 SE",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      220,
+      220
+    ],
+    "exclude": []
+  },
+  {
+    "id": "creality-hi",
+    "brand": "Creality",
+    "model": "Hi",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      260,
+      260
+    ],
+    "exclude": []
+  },
+  {
+    "id": "creality-ender-3-v3",
+    "brand": "Creality",
+    "model": "Ender-3 V3",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      220,
+      220
+    ],
+    "exclude": []
+  },
+  {
+    "id": "creality-ender-3-v3-se",
+    "brand": "Creality",
+    "model": "Ender-3 V3 SE",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      220,
+      220
+    ],
+    "exclude": []
+  },
+  {
+    "id": "creality-ender-3-v3-ke",
+    "brand": "Creality",
+    "model": "Ender-3 V3 KE",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      220,
+      220
+    ],
+    "exclude": []
+  },
+  {
+    "id": "creality-ender-3-v3-plus",
+    "brand": "Creality",
+    "model": "Ender-3 V3 Plus",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      300,
+      300
+    ],
+    "exclude": []
+  },
+  {
+    "id": "creality-ender-3-v4",
+    "brand": "Creality",
+    "model": "Ender-3 V4",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      220,
+      220
+    ],
+    "exclude": []
+  },
+  {
+    "id": "creality-ender-5-max",
+    "brand": "Creality",
+    "model": "Ender-5 Max",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      400,
+      400
+    ],
+    "exclude": []
+  },
+  {
+    "id": "creality-ender-3-s1-plus",
+    "brand": "Creality",
+    "model": "Ender-3 S1 Plus",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      300,
+      300
+    ],
+    "exclude": []
+  },
+  {
+    "id": "creality-ender-3-s1-pro",
+    "brand": "Creality",
+    "model": "Ender-3 S1 Pro",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      220,
+      220
+    ],
+    "exclude": []
+  },
+  {
+    "id": "creality-ender-3-s1",
+    "brand": "Creality",
+    "model": "Ender-3 S1",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      220,
+      220
+    ],
+    "exclude": []
+  },
+  {
+    "id": "creality-ender-5-s1",
+    "brand": "Creality",
+    "model": "Ender-5 S1",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      220,
+      220
+    ],
+    "exclude": []
+  },
+  {
+    "id": "creality-cr-10-se",
+    "brand": "Creality",
+    "model": "CR-10 SE",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      220,
+      220
+    ],
+    "exclude": [
+      [
+        9.6,
+        19.5,
+        10.9,
+        145.5
+      ]
+    ]
+  },
+  {
+    "id": "creality-ender-3-v2-neo",
+    "brand": "Creality",
+    "model": "Ender-3 V2 Neo",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      220,
+      220
+    ],
+    "exclude": [
+      [
+        9.6,
+        19.5,
+        10.9,
+        145.5
+      ]
+    ]
+  },
+  {
+    "id": "creality-ender-3-v2",
+    "brand": "Creality",
+    "model": "Ender-3 V2",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      220,
+      220
+    ],
+    "exclude": []
+  },
+  {
+    "id": "creality-ender-3-pro",
+    "brand": "Creality",
+    "model": "Ender-3 Pro",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      220,
+      220
+    ],
+    "exclude": []
+  },
+  {
+    "id": "creality-ender-3",
+    "brand": "Creality",
+    "model": "Ender-3",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      220,
+      220
+    ],
+    "exclude": []
+  },
+  {
+    "id": "elegoo-centauri-carbon",
+    "brand": "Elegoo",
+    "model": "Centauri Carbon",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "exclude": [
+      [
+        246,
+        0,
+        256,
+        20
+      ]
+    ]
+  },
+  {
+    "id": "elegoo-centauri-carbon-2",
+    "brand": "Elegoo",
+    "model": "Centauri Carbon 2",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "exclude": [
+      [
+        246,
+        0,
+        256,
+        20
+      ]
+    ]
+  },
+  {
+    "id": "elegoo-centauri",
+    "brand": "Elegoo",
+    "model": "Centauri",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "exclude": [
+      [
+        246,
+        0,
+        256,
+        20
+      ]
+    ]
+  },
+  {
+    "id": "elegoo-centauri-2",
+    "brand": "Elegoo",
+    "model": "Centauri 2",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "exclude": [
+      [
+        246,
+        0,
+        256,
+        20
+      ]
+    ]
+  },
+  {
+    "id": "elegoo-orangestorm-giga",
+    "brand": "Elegoo",
+    "model": "OrangeStorm Giga",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      810,
+      805
+    ],
+    "exclude": []
+  },
+  {
+    "id": "elegoo-neptune-4-pro",
+    "brand": "Elegoo",
+    "model": "Neptune 4 Pro",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      230,
+      230
+    ],
+    "exclude": []
+  },
+  {
+    "id": "elegoo-neptune-4",
+    "brand": "Elegoo",
+    "model": "Neptune 4",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      230,
+      230
+    ],
+    "exclude": []
+  },
+  {
+    "id": "elegoo-neptune-4-plus",
+    "brand": "Elegoo",
+    "model": "Neptune 4 Plus",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      325,
+      325
+    ],
+    "exclude": []
+  },
+  {
+    "id": "elegoo-neptune-4-max",
+    "brand": "Elegoo",
+    "model": "Neptune 4 Max",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      426,
+      426
+    ],
+    "exclude": []
+  },
+  {
+    "id": "elegoo-neptune-3-pro",
+    "brand": "Elegoo",
+    "model": "Neptune 3 Pro",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      230,
+      230
+    ],
+    "exclude": []
+  },
+  {
+    "id": "elegoo-neptune-3-plus",
+    "brand": "Elegoo",
+    "model": "Neptune 3 Plus",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      325,
+      325
+    ],
+    "exclude": []
+  },
+  {
+    "id": "elegoo-neptune-3-max",
+    "brand": "Elegoo",
+    "model": "Neptune 3 Max",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      425,
+      425
+    ],
+    "exclude": []
+  },
+  {
+    "id": "anycubic-kobra-s1",
+    "brand": "Anycubic",
+    "model": "Kobra S1",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      250,
+      250
+    ],
+    "exclude": []
+  },
+  {
+    "id": "anycubic-kobra-3",
+    "brand": "Anycubic",
+    "model": "Kobra 3",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      255,
+      255
+    ],
+    "exclude": []
+  },
+  {
+    "id": "anycubic-kobra-3-max",
+    "brand": "Anycubic",
+    "model": "Kobra 3 Max",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      426,
+      420
+    ],
+    "exclude": [
+      [
+        0,
+        0,
+        3,
+        420
+      ],
+      [
+        423,
+        0,
+        426,
+        420
+      ]
+    ]
+  },
+  {
+    "id": "anycubic-kobra-3-max-v2",
+    "brand": "Anycubic",
+    "model": "Kobra 3 Max V2",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      426,
+      420
+    ],
+    "exclude": []
+  },
+  {
+    "id": "anycubic-kobra-3-v2",
+    "brand": "Anycubic",
+    "model": "Kobra 3 V2",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      255,
+      255
+    ],
+    "exclude": []
+  },
+  {
+    "id": "anycubic-kobra-s1-max",
+    "brand": "Anycubic",
+    "model": "Kobra S1 Max",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      350,
+      350
+    ],
+    "exclude": []
+  },
+  {
+    "id": "anycubic-kobra-x",
+    "brand": "Anycubic",
+    "model": "Kobra X",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      260,
+      260
+    ],
+    "exclude": []
+  },
+  {
+    "id": "anycubic-kobra-2-pro",
+    "brand": "Anycubic",
+    "model": "Kobra 2 Pro",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      220,
+      220
+    ],
+    "exclude": []
+  },
+  {
+    "id": "anycubic-kobra-2-plus",
+    "brand": "Anycubic",
+    "model": "Kobra 2 Plus",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      320,
+      320
+    ],
+    "exclude": []
+  },
+  {
+    "id": "anycubic-kobra-2-max",
+    "brand": "Anycubic",
+    "model": "Kobra 2 Max",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      420,
+      420
+    ],
+    "exclude": []
+  },
+  {
+    "id": "anycubic-kobra-2",
+    "brand": "Anycubic",
+    "model": "Kobra 2",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      220,
+      220
+    ],
+    "exclude": []
+  },
+  {
+    "id": "anycubic-kobra-2-neo",
+    "brand": "Anycubic",
+    "model": "Kobra 2 Neo",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      220,
+      220
+    ],
+    "exclude": []
+  },
+  {
+    "id": "qidi-q2",
+    "brand": "Qidi",
+    "model": "Q2",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      270,
+      270
+    ],
+    "exclude": [
+      [
+        0,
+        0,
+        11,
+        16
+      ]
+    ]
+  },
+  {
+    "id": "qidi-q1-pro",
+    "brand": "Qidi",
+    "model": "Q1 Pro",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      245,
+      245
+    ],
+    "exclude": [
+      [
+        25,
+        240,
+        115,
+        245
+      ],
+      [
+        208,
+        240,
+        245,
+        245
+      ]
+    ]
+  },
+  {
+    "id": "qidi-plus4",
+    "brand": "Qidi",
+    "model": "Plus4",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      305,
+      305
+    ],
+    "exclude": [
+      [
+        0,
+        302,
+        35,
+        305
+      ],
+      [
+        293,
+        0,
+        305,
+        20
+      ]
+    ]
+  },
+  {
+    "id": "qidi-max4",
+    "brand": "Qidi",
+    "model": "Max4",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      390,
+      390
+    ],
+    "exclude": [
+      [
+        0,
+        0,
+        16,
+        13
+      ],
+      [
+        0,
+        13,
+        6,
+        23
+      ],
+      [
+        0,
+        387,
+        53,
+        390
+      ],
+      [
+        338,
+        384,
+        390,
+        390
+      ]
+    ]
+  },
+  {
+    "id": "qidi-x-max-3",
+    "brand": "Qidi",
+    "model": "X-Max 3",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      325,
+      325
+    ],
+    "exclude": []
+  },
+  {
+    "id": "qidi-q2c",
+    "brand": "Qidi",
+    "model": "Q2C",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      270,
+      270
+    ],
+    "exclude": [
+      [
+        0,
+        0,
+        11,
+        16
+      ]
+    ]
+  },
+  {
+    "id": "qidi-plus5",
+    "brand": "Qidi",
+    "model": "X-Plus 5",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      320,
+      320
+    ],
+    "exclude": [
+      [
+        0,
+        0,
+        9,
+        13
+      ]
+    ]
+  },
+  {
+    "id": "qidi-smart5",
+    "brand": "Qidi",
+    "model": "X-Smart 5",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      180,
+      180
+    ],
+    "exclude": [
+      [
+        168,
+        0,
+        180,
+        32
+      ]
+    ]
+  },
+  {
+    "id": "qidi-x-plus-3",
+    "brand": "Qidi",
+    "model": "X-Plus 3",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      280,
+      280
+    ],
+    "exclude": []
+  },
+  {
+    "id": "qidi-x-smart-3",
+    "brand": "Qidi",
+    "model": "X-Smart 3",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      175,
+      180
+    ],
+    "exclude": []
+  },
+  {
+    "id": "flashforge-creator-5-pro",
+    "brand": "Flashforge",
+    "model": "Creator 5 Pro",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "exclude": []
+  },
+  {
+    "id": "flashforge-creator-5",
+    "brand": "Flashforge",
+    "model": "Creator 5",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "exclude": []
+  },
+  {
+    "id": "flashforge-ad5m",
+    "brand": "Flashforge",
+    "model": "Adventurer 5M",
+    "slicer": "orca",
+    "area": [
+      -110,
+      -110,
+      110,
+      110
+    ],
+    "exclude": []
+  },
+  {
+    "id": "flashforge-ad5m-pro",
+    "brand": "Flashforge",
+    "model": "Adventurer 5M Pro",
+    "slicer": "orca",
+    "area": [
+      -110,
+      -110,
+      110,
+      110
+    ],
+    "exclude": []
+  },
+  {
+    "id": "flashforge-ad5x",
+    "brand": "Flashforge",
+    "model": "AD5X",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      220,
+      220
+    ],
+    "exclude": []
+  },
+  {
+    "id": "flashforge-adventurer-a5",
+    "brand": "Flashforge",
+    "model": "Adventurer A5",
+    "slicer": "orca",
+    "area": [
+      -110,
+      -110,
+      110,
+      110
+    ],
+    "exclude": []
+  },
+  {
+    "id": "flashforge-guider4",
+    "brand": "Flashforge",
+    "model": "Guider 4",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      300,
+      300
+    ],
+    "exclude": []
+  },
+  {
+    "id": "flashforge-guider4-pro",
+    "brand": "Flashforge",
+    "model": "Guider 4 Pro",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      300,
+      300
+    ],
+    "exclude": []
+  },
+  {
+    "id": "sovol-sv08",
+    "brand": "Sovol",
+    "model": "SV08",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      350,
+      350
+    ],
+    "exclude": []
+  },
+  {
+    "id": "sovol-sv06",
+    "brand": "Sovol",
+    "model": "SV06",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      220,
+      220
+    ],
+    "exclude": []
+  },
+  {
+    "id": "sovol-zero",
+    "brand": "Sovol",
+    "model": "Zero",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      152.4,
+      152.4
+    ],
+    "exclude": []
+  },
+  {
+    "id": "sovol-sv08-max",
+    "brand": "Sovol",
+    "model": "SV08 MAX",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      500,
+      500
+    ],
+    "exclude": []
+  },
+  {
+    "id": "sovol-sv06-plus",
+    "brand": "Sovol",
+    "model": "SV06 Plus",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      300,
+      300
+    ],
+    "exclude": []
+  },
+  {
+    "id": "sovol-sv06-ace",
+    "brand": "Sovol",
+    "model": "SV06 ACE",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      220,
+      220
+    ],
+    "exclude": []
+  },
+  {
+    "id": "sovol-sv06-plus-ace",
+    "brand": "Sovol",
+    "model": "SV06 Plus ACE",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      300,
+      300
+    ],
+    "exclude": []
+  },
+  {
+    "id": "sovol-sv07-plus",
+    "brand": "Sovol",
+    "model": "SV07 Plus",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      300,
+      300
+    ],
+    "exclude": []
+  },
+  {
+    "id": "sovol-sv07",
+    "brand": "Sovol",
+    "model": "SV07",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      220,
+      220
+    ],
+    "exclude": []
+  },
+  {
+    "id": "voron-2.4-350",
+    "brand": "Voron",
+    "model": "2.4 350",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      350,
+      350
+    ],
+    "exclude": []
+  },
+  {
+    "id": "voron-2.4-300",
+    "brand": "Voron",
+    "model": "2.4 300",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      300,
+      300
+    ],
+    "exclude": []
+  },
+  {
+    "id": "voron-2.4-250",
+    "brand": "Voron",
+    "model": "2.4 250",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      250,
+      250
+    ],
+    "exclude": []
+  },
+  {
+    "id": "voron-trident-350",
+    "brand": "Voron",
+    "model": "Trident 350",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      350,
+      350
+    ],
+    "exclude": []
+  },
+  {
+    "id": "voron-trident-300",
+    "brand": "Voron",
+    "model": "Trident 300",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      300,
+      300
+    ],
+    "exclude": []
+  },
+  {
+    "id": "voron-trident-250",
+    "brand": "Voron",
+    "model": "Trident 250",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      250,
+      250
+    ],
+    "exclude": []
+  },
+  {
+    "id": "voron-0.1",
+    "brand": "Voron",
+    "model": "0.1",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      120,
+      120
+    ],
+    "exclude": []
+  },
+  {
+    "id": "snapmaker-u1",
+    "brand": "Snapmaker",
+    "model": "U1",
+    "slicer": "orca",
+    "area": [
+      0.5,
+      1,
+      270.5,
+      271
+    ],
+    "exclude": []
+  },
+  {
+    "id": "artillery-sidewinder-x4-plus",
+    "brand": "Artillery",
+    "model": "Sidewinder X4 Plus",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      300,
+      310
+    ],
+    "exclude": []
+  },
+  {
+    "id": "artillery-sidewinder-x4-pro",
+    "brand": "Artillery",
+    "model": "Sidewinder X4 Pro",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      240,
+      250
+    ],
+    "exclude": []
+  },
+  {
+    "id": "artillery-m1-pro",
+    "brand": "Artillery",
+    "model": "M1 Pro",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      260,
+      260
+    ],
+    "exclude": [
+      [
+        239,
+        1.5,
+        240.5,
+        10.5
+      ]
+    ]
+  },
+  {
+    "id": "artillery-sidewinder-x3-plus",
+    "brand": "Artillery",
+    "model": "Sidewinder X3 Plus",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      300,
+      305
+    ],
+    "exclude": []
+  },
+  {
+    "id": "artillery-sidewinder-x3-pro",
+    "brand": "Artillery",
+    "model": "Sidewinder X3 Pro",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      240,
+      245
+    ],
+    "exclude": []
+  },
+  {
+    "id": "phrozen-arco",
+    "brand": "Phrozen",
+    "model": "Arco",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      300,
+      300
+    ],
+    "exclude": []
+  },
+  {
+    "id": "ratrig-v-core-4-300",
+    "brand": "RatRig",
+    "model": "V-Core 4 300",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      300,
+      300
+    ],
+    "exclude": []
+  },
+  {
+    "id": "ratrig-v-core-4-400",
+    "brand": "RatRig",
+    "model": "V-Core 4 400",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      400,
+      400
+    ],
+    "exclude": []
+  },
+  {
+    "id": "ratrig-v-core-4-500",
+    "brand": "RatRig",
+    "model": "V-Core 4 500",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      500,
+      500
+    ],
+    "exclude": []
+  },
+  {
+    "id": "anker-m5",
+    "brand": "AnkerMake",
+    "model": "M5",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      235,
+      235
+    ],
+    "exclude": []
+  },
+  {
+    "id": "anker-m5c",
+    "brand": "AnkerMake",
+    "model": "M5C",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      220,
+      220
+    ],
+    "exclude": []
+  },
+  {
+    "id": "kingroon-klp1",
+    "brand": "Kingroon",
+    "model": "KLP1",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      230,
+      230
+    ],
+    "exclude": []
+  },
+  {
+    "id": "twotrees-sk1",
+    "brand": "Two Trees",
+    "model": "SK1",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "exclude": [
+      [
+        49.5,
+        9.5,
+        200.5,
+        10.5
+      ]
+    ]
+  },
+  {
+    "id": "peopoly-magneto-x",
+    "brand": "Peopoly",
+    "model": "Magneto X",
+    "slicer": "orca",
+    "area": [
+      0,
+      0,
+      300,
+      400
+    ],
+    "exclude": []
+  }
+]
